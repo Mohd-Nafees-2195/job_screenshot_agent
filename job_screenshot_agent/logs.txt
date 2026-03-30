@@ -1,0 +1,48 @@
+2026-03-30 14:45:20,931 - INFO - Opening URL: https://www.anthropic.com/jobs
+2026-03-30 14:45:28,509 - INFO - Success: https://www.anthropic.com/jobs
+2026-03-30 14:45:28,509 - INFO - Opening URL: https://www.amazon.jobs/en/jobs/2895306/software-development-engineer
+2026-03-30 14:45:30,642 - INFO - Success: https://www.amazon.jobs/en/jobs/2895306/software-development-engineer
+2026-03-30 14:45:30,642 - INFO - Opening URL: https://boards.greenhouse.io/figma/jobs/5227937004
+2026-03-30 14:45:35,386 - INFO - Success: https://boards.greenhouse.io/figma/jobs/5227937004
+2026-03-30 14:45:35,386 - INFO - Opening URL: https://careers.techcorp-xyz99999.com/jobs/opening/fse-2024
+2026-03-30 14:45:36,104 - ERROR - Failed: https://careers.techcorp-xyz99999.com/jobs/opening/fse-2024 | Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.techcorp-xyz99999.com/jobs/opening/fse-2024
+Call log:
+  - navigating to "https://careers.techcorp-xyz99999.com/jobs/opening/fse-2024", waiting until "load"
+
+2026-03-30 14:45:36,104 - INFO - Opening URL: https://www.linkedin.com/jobs/view/3847201938
+2026-03-30 14:45:37,862 - ERROR - Failed: https://www.linkedin.com/jobs/view/3847201938 | Error: Page.goto: Navigation to "https://www.linkedin.com/jobs/view/3847201938" is interrupted by another navigation to "chrome-error://chromewebdata/"
+Call log:
+  - navigating to "https://www.linkedin.com/jobs/view/3847201938", waiting until "load"
+
+2026-03-30 14:49:03,747 - INFO - Opening URL: https://www.anthropic.com/jobs
+2026-03-30 14:49:11,907 - INFO - Success: https://www.anthropic.com/jobs
+2026-03-30 14:49:11,908 - INFO - Opening URL: https://www.amazon.jobs/en/jobs/2895306/software-development-engineer
+2026-03-30 14:49:13,886 - INFO - Success: https://www.amazon.jobs/en/jobs/2895306/software-development-engineer
+2026-03-30 14:49:13,886 - INFO - Opening URL: https://boards.greenhouse.io/figma/jobs/5227937004
+2026-03-30 14:49:17,240 - INFO - Success: https://boards.greenhouse.io/figma/jobs/5227937004
+2026-03-30 14:49:17,240 - INFO - Opening URL: https://careers.techcorp-xyz99999.com/jobs/opening/fse-2024
+2026-03-30 14:49:17,703 - ERROR - Failed: https://careers.techcorp-xyz99999.com/jobs/opening/fse-2024 | Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.techcorp-xyz99999.com/jobs/opening/fse-2024
+Call log:
+  - navigating to "https://careers.techcorp-xyz99999.com/jobs/opening/fse-2024", waiting until "load"
+
+2026-03-30 14:49:17,704 - INFO - Opening URL: https://www.linkedin.com/jobs/view/3847201938
+2026-03-30 14:49:19,473 - ERROR - Failed: https://www.linkedin.com/jobs/view/3847201938 | Error: Page.goto: Navigation to "https://www.linkedin.com/jobs/view/3847201938" is interrupted by another navigation to "chrome-error://chromewebdata/"
+Call log:
+  - navigating to "https://www.linkedin.com/jobs/view/3847201938", waiting until "load"
+
+2026-03-30 15:00:32,374 - INFO - Opening URL: https://www.anthropic.com/jobs
+2026-03-30 15:00:37,978 - INFO - Success: https://www.anthropic.com/jobs
+2026-03-30 15:00:37,978 - INFO - Opening URL: https://www.amazon.jobs/en/jobs/2895306/software-development-engineer
+2026-03-30 15:00:45,705 - INFO - Success: https://www.amazon.jobs/en/jobs/2895306/software-development-engineer
+2026-03-30 15:00:45,705 - INFO - Opening URL: https://boards.greenhouse.io/figma/jobs/5227937004
+2026-03-30 15:00:49,261 - INFO - Success: https://boards.greenhouse.io/figma/jobs/5227937004
+2026-03-30 15:00:49,261 - INFO - Opening URL: https://careers.techcorp-xyz99999.com/jobs/opening/fse-2024
+2026-03-30 15:00:49,736 - ERROR - Failed: https://careers.techcorp-xyz99999.com/jobs/opening/fse-2024 | Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.techcorp-xyz99999.com/jobs/opening/fse-2024
+Call log:
+  - navigating to "https://careers.techcorp-xyz99999.com/jobs/opening/fse-2024", waiting until "load"
+
+2026-03-30 15:00:49,736 - INFO - Opening URL: https://www.linkedin.com/jobs/view/3847201938
+2026-03-30 15:00:51,424 - ERROR - Failed: https://www.linkedin.com/jobs/view/3847201938 | Error: Page.goto: Navigation to "https://www.linkedin.com/jobs/view/3847201938" is interrupted by another navigation to "chrome-error://chromewebdata/"
+Call log:
+  - navigating to "https://www.linkedin.com/jobs/view/3847201938", waiting until "load"
+
